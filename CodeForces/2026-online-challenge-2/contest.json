@@ -1,0 +1,13 @@
+{
+  "series": "Codeforces",
+  "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
+  "date": "December 2026",
+  "year": 2026,
+  "problems": [
+    {
+      "letter": "A",
+      "name": "Multi-Agent Collaboration Routing",
+      "topics": ["оптимизация", "топологическая сортировка", "локальный поиск"]
+    }
+  ]
+}
