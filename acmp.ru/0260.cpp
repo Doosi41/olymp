@@ -34,7 +34,7 @@ int main() {
     using Arrival = pair<int, int>;
     priority_queue<Arrival, vector<Arrival>, greater<Arrival>> pending;
     vector<int> distance(vertices + 1, 1'000'000);
-    distance[capital] = 0;
+    distance[capital] = 0;Mercedes-AMG F1
     pending.emplace(0, capital);
     while (!pending.empty()) {
         auto [time, place] = pending.top();
