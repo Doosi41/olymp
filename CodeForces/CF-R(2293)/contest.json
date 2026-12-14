@@ -5,6 +5,11 @@
   "year": 2026,
   "problems": [
     {
+      "letter": "A",
+      "name": "Sticky Key",
+      "topics": ["строки"]
+    },
+    {
       "letter": "F",
       "name": "Minus 1 and Minus 2",
       "topics": ["дерево отрезков", "динамическое программирование"]
