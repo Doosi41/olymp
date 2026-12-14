@@ -1,0 +1,13 @@
+{
+  "series": "Codeforces",
+  "title": "Educational Codeforces Round 197 (Rated for Div. 2)",
+  "date": "December 14, 2026",
+  "year": 2026,
+  "problems": [
+    {
+      "letter": "F",
+      "name": "Minus 1 and Minus 2",
+      "topics": ["дерево отрезков", "динамическое программирование"]
+    }
+  ]
+}
